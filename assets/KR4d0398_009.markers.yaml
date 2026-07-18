@@ -133,6 +133,7 @@ markers:
   - {type: indent, offset: 390, content: 　　　, id: KR4d0398_krp_009-bkkind7}
   - {type: substitution, offset: 395, original: 巻, replacement: 卷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20024}}
   - {type: punctuation, offset: 398, content: (, id: KR4d0398_krp_009-bkkpn1}
+  - {type: voice, offset: 398, length: 6, name: note, id: n1}
   - {type: substitution, offset: 400, original: 炤, replacement: 照, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17592}}
   - {type: punctuation, offset: 401, content: /, id: KR4d0398_krp_009-bkkpn2}
   - {type: substitution, offset: 402, original: 彦, replacement: 彥, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20772}}
@@ -1298,4 +1299,4 @@ markers:
 
       ', id: KR4d0398_krp_009-bkkkrnewl287}
   back: []
-hash: sha256:3c33676c74698b2ff003fcdff1a48ae7765ae828682f9c535ed3249eaaeb9154
+hash: sha256:697c8bcbe335a9f3bfb6d5bf09828eee11b4d7db4b85e3ddb7c7b92db2661593
